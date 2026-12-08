@@ -63,6 +63,7 @@ AI coding assistants offer a range of core functionalities designed to enhance t
 - [Replit](https://replit.com/): simply describe your idea above and let the Agent build it for you
 - [Bolt.new](https://bolt.new/): prompt, run, edit, and deploy full-stack web and mobile apps
 - [Lovable](https://lovable.dev/): idea to app in seconds. Lovable is your superhuman full stack engineer
+- [AladdinX](https://aladdinx.app/): describe your app and AladdinX plans, designs, codes and deploys it, with free hosting and built-in chat, video chat and Stripe payments
 - [v0 by Vercel](https://v0.dev/chat): assistant to build NextJS frontend
 
 ## AI IDEs
